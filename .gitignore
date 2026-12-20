@@ -1,0 +1,6 @@
+/log-inspector
+__pycache__/
+*.o
+*.log
+!examples/*.log
+.DS_Store

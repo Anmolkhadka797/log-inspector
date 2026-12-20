@@ -1,0 +1,7 @@
+2026-10-01T09:00:00Z INFO api Server started
+2026-10-01T09:00:01Z DEBUG api Route initialized
+2026-10-01T09:02:03Z WARN database Slow query detected
+2026-10-01T09:05:00Z ERROR api Request failed
+2026-10-01T09:06:12Z INFO worker Queue drained
+2026-10-01T09:08:00Z CRITICAL database Connection unavailable
+2026-10-01T09:12:00Z INFO database Connection restored
